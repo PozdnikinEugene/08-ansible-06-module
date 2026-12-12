@@ -27,20 +27,20 @@ Cсылки на [collection](https://github.com/PozdnikinEugene/my_own_collecti
 
 
 Проверка module на исполняемость локально.
-![1](img/1-1.pmg)
+![1](img/1-1.png)
 
 Проверка через playbook на идемпотентность.
 
-![2](img/1-2.pmg)
+![2](img/1-2.png)
 
 Установка collection из локального архива: ansible-galaxy collection install <archivename>.tar.gz
 
-![3](img/1-3.pmg)
+![3](img/1-3.png)
 
 
 Запуск playbook
 
-![4](img/1-4.pmg)
+![4](img/1-4.png)
 
 
 
